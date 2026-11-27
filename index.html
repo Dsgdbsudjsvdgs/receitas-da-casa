@@ -1,177 +1,1009 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Receitas da Casa - Site de receitas com design inspirado no pôster do Bolo de Laranja">
-  <title>Receitas da Casa</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <!-- Header fixo -->
-  <header class="header" role="banner">
-    <div class="container header-inner">
-      <a href="#" class="logo" aria-label="Receitas da Casa - Início">
-        <svg class="logo-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-          <circle cx="24" cy="24" r="22" fill="#E85D04"/>
-          <path d="M24 14c-5.5 0-10 4.5-10 10s4.5 10 10 10 10-4.5 10-10-4.5-10-10-10zm0 16c-3.3 0-6-2.7-6-6s2.7-6 6-6 6 2.7 6 6-2.7 6-6 6z" fill="#F5E6D3"/>
-          <path d="M24 8c-8.8 0-16 7.2-16 16s7.2 16 16 16 16-7.2 16-16-7.2-16-16-16zm0 28c-6.6 0-12-5.4-12-12s5.4-12 12-12 12 5.4 12 12-5.4 12-12 12z" fill="#FFF" opacity="0.3"/>
-        </svg>
-        <span class="logo-text">Receitas da Casa</span>
-      </a>
-      
-      <nav class="nav" role="navigation" aria-label="Navegação principal">
-        <ul class="nav-list">
-          <li><a href="#receita-do-dia" class="nav-link">Receita do Dia</a></li>
-          <li><a href="#grade" class="nav-link">Todas as Receitas</a></li>
-          <li><a href="#sobre" class="nav-link">Sobre o Design</a></li>
-        </ul>
-      </nav>
-      
-      <button class="theme-toggle" aria-label="Alternar tema" aria-pressed="false">
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <circle cx="12" cy="12" r="5"/>
-          <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
-        </svg>
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-        </svg>
-      </button>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Bolo de Laranja com Suco</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: site de receitas com cabeçalho fixo, receita do dia animada, faixa em movimento, grade de cards selecionáveis, receita aberta (porções e passos interativos), roteiro para PowerPoint, nota sobre o design do pôster. */
+:root{
+  --bg:#FFF6E5;
+  --surface:#FFFBF2;
+  --fg:#2A1608;
+  --muted:#6B4A32;
+  --accent:#F58A1F;
+  --on-accent:#2A1608;
+  --line:#2A1608;
+  --soft:#F7E4C2;
+  --strip-bg:#2A1608;
+  --strip-fg:#FFF6E5;
+  --font-display:'Bricolage Grotesque',system-ui,sans-serif;
+  --font-body:'DM Sans',system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1E1109;--surface:#2A1A0F;--fg:#FFF1DC;--muted:#D9B995;--line:#FFF1DC;--soft:#3A2515;
+    --strip-bg:#FFF1DC;--strip-fg:#2A1608;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1E1109;--surface:#2A1A0F;--fg:#FFF1DC;--muted:#D9B995;--line:#FFF1DC;--soft:#3A2515;
+  --strip-bg:#FFF1DC;--strip-fg:#2A1608;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:17px;line-height:1.55;margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--bg)}
+h1,h2,h3{font-family:var(--font-display);margin:0;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section[id]{scroll-margin-top:88px}
+:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
+
+/* cabeçalho */
+.site-head{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--bg);border-bottom:2px solid var(--line)}
+.site-head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px}
+.logo{display:flex;align-items:center;gap:10px;min-height:56px;text-decoration:none;font-family:var(--font-display);font-weight:800;font-size:21px}
+.logo i{display:block;width:22px;height:22px;border-radius:50%;background:var(--accent);border:3px solid var(--line)}
+.nav{display:flex;flex-wrap:wrap;gap:0 20px}
+.nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:700;font-size:15px;border-bottom:3px solid transparent}
+.nav a:hover{border-bottom-color:var(--accent)}
+
+/* destaque */
+.hero{position:relative;background:var(--accent);color:var(--on-accent);overflow:hidden}
+.hero .wrap{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 32px;padding-top:48px}
+.hero-text{flex:1 1 360px;min-width:0;padding-bottom:56px}
+.badge{display:inline-block;padding:4px 14px;border:2px solid #2A1608;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.hero h1{font-weight:800;font-size:clamp(52px,11vw,96px);line-height:1.06;margin-top:20px}
+.hero .line{display:block;padding-bottom:.1em;margin-bottom:-.1em;overflow:hidden}
+.hero .line>span{display:block}
+.pill{display:inline-block;margin-top:20px;padding:6px 20px 8px;border-radius:999px;background:#2A1608;color:#FFF6E5;font-family:var(--font-display);font-weight:800;font-size:28px;line-height:1.1}
+.lead{margin:24px 0 0;max-width:30ch;font-size:19px;font-weight:500}
+.meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin:24px 0 0;padding:0;list-style:none;font-weight:700;font-size:15px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;border:2px solid #2A1608;font-weight:700;text-decoration:none;font-size:16px;color:#2A1608}
+.btn.solid{background:#2A1608;color:#FFF6E5}
+.btn:hover{transform:translateY(-2px)}
+.hero a:focus-visible{outline-color:#2A1608}
+.hero-art{flex:0 1 420px;min-width:0;align-self:flex-end;padding-bottom:20px}
+.hero-art svg{display:block;width:100%;height:auto;max-width:460px;margin-left:auto}
+.dot{position:absolute;border-radius:50%;background:rgba(255,246,229,.38);z-index:0}
+
+/* faixa */
+.marquee{background:var(--strip-bg);color:var(--strip-fg);overflow:hidden;padding:14px 0;border-bottom:2px solid var(--line)}
+.marquee-track{display:flex;width:max-content}
+.marquee-group{display:flex;align-items:center;gap:28px;padding-right:28px;font-family:var(--font-display);font-weight:800;font-size:20px;white-space:nowrap}
+.marquee-group i{width:12px;height:12px;border-radius:50%;background:var(--accent);display:block}
+
+/* receitas */
+main{padding-block:72px 24px}
+h2{font-weight:800;font-size:32px;line-height:1.1}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 16px;margin-bottom:20px}
+.sec-sub{margin:8px 0 0;color:var(--muted);max-width:60ch}
+.finder{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:flex-end;margin-bottom:28px}
+.field{flex:1 1 260px;min-width:0}
+.field label{display:block;font-size:14px;color:var(--muted);margin-bottom:6px}
+.field input{width:100%;min-height:48px;padding:0 20px;font:inherit;color:var(--fg);background:var(--surface);border:2px solid var(--line);border-radius:999px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button,.servings button{font:inherit;font-weight:700;font-size:15px;min-width:44px;min-height:44px;padding:0 16px;background:transparent;color:var(--fg);border:2px solid var(--line);border-radius:999px;cursor:pointer}
+.chips button[aria-pressed="true"],.servings button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+.count{font-size:14px;color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:24px}
+.card{position:relative;background:var(--surface);border-top:3px solid var(--line);display:flex;flex-direction:column;min-width:0}
+.card.sel{outline:3px solid var(--accent);outline-offset:2px}
+.tile{height:130px;display:grid;place-items:center;overflow:hidden}
+.tile svg{width:120px;height:90px;display:block}
+.card-body{padding:14px 16px 6px;display:flex;flex-direction:column;gap:4px;flex:1}
+.cat{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.card.cur .cat::after{content:" · aberta"}
+.card h3{font-size:20px;line-height:1.2}
+.open{font:inherit;font-family:var(--font-display);font-weight:800;font-size:20px;line-height:1.2;text-align:left;background:none;border:0;padding:0;color:inherit;cursor:pointer}
+.open::after{content:"";position:absolute;inset:0}
+.open:focus-visible{outline:none}
+.open:focus-visible::after{outline:3px solid var(--fg);outline-offset:2px}
+.status{font-size:14px;color:var(--muted)}
+.pick{position:relative;z-index:2;display:flex;align-items:center;gap:10px;min-height:48px;padding:0 16px 8px;font-size:15px;font-weight:700;cursor:pointer}
+.pick input{width:22px;height:22px;margin:0;accent-color:var(--accent);flex:none}
+.empty{padding:32px 0;color:var(--muted)}
+
+/* receita aberta */
+.recipe{margin-top:96px}
+.recipe h2:focus{outline:none}
+.recipe-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 24px;margin-bottom:28px}
+.recipe-head p{margin:8px 0 0;color:var(--muted);max-width:56ch}
+.facts{display:flex;flex-wrap:wrap;gap:6px 24px;margin:16px 0 0;padding:0;list-style:none;font-weight:700;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:56px 64px;align-items:start}
+.cols>*{min-width:0}
+.servings-label{font-size:14px;color:var(--muted);margin:0 0 8px}
+.servings{display:flex;gap:6px;flex-wrap:wrap}
+.rend{margin:10px 0 0;font-size:14px;color:var(--muted)}
+.group-title{font-family:var(--font-body);font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:28px 0 4px}
+.group-title.first{margin-top:0}
+ul.ing{list-style:none;margin:0;padding:0}
+.ing li{border-top:2px solid var(--line)}
+.ing label{display:flex;align-items:center;gap:14px;min-height:56px;padding:8px 0;cursor:pointer}
+.ing input{width:22px;height:22px;flex:none;accent-color:var(--accent);margin:0}
+.ing .qty{font-family:var(--font-display);font-weight:800;font-size:26px;line-height:1;min-width:2.2ch;font-variant-numeric:tabular-nums;display:inline-block}
+.ing input:checked ~ span{opacity:.5;text-decoration:line-through}
+.fine{margin:16px 0 0;font-size:14px;color:var(--muted);max-width:56ch}
+.progress{margin:0 0 28px}
+.progress-text{font-size:14px;color:var(--muted);margin-bottom:8px}
+.bar{height:10px;border-radius:999px;background:var(--soft);overflow:hidden;border:2px solid var(--line)}
+.bar i{display:block;height:100%;width:0;background:var(--accent)}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:28px}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px}
+.steps .n{width:44px;height:44px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font-family:var(--font-display);font-weight:800;font-size:22px}
+.steps h3{font-size:22px;line-height:1.2;margin-top:8px}
+.steps p{margin:6px 0 0;max-width:60ch}
+.steps .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:12px}
+.steps .tag{display:inline-block;padding:2px 12px;border-radius:999px;background:var(--soft);font-weight:700;font-size:14px}
+.done-btn{font:inherit;font-weight:700;font-size:14px;min-height:44px;padding:0 16px;background:transparent;color:var(--fg);border:2px solid var(--line);border-radius:999px;cursor:pointer}
+.done-btn[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.steps li.done h3{text-decoration:line-through;opacity:.6}
+.steps li.done .n{background:var(--fg);color:var(--bg)}
+.ready{margin:24px 0 0;padding:14px 18px;background:var(--accent);color:var(--on-accent);font-family:var(--font-display);font-weight:800;font-size:22px;border-radius:16px}
+.tips{margin-top:64px}
+.tips-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px;margin-top:20px}
+.tip{background:var(--surface);border-top:3px solid var(--line);padding:18px 20px 22px}
+.tip h3{font-size:20px;line-height:1.2}
+.tip p{margin:8px 0 0;color:var(--muted)}
+
+/* roteiro */
+.roteiro{margin-top:96px}
+.tray{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px 48px;align-items:start}
+.tray>*{min-width:0}
+.sel-list{list-style:none;margin:0;padding:0}
+.sel-list li{display:flex;align-items:center;gap:12px;border-top:2px solid var(--line);min-height:56px;padding:6px 0}
+.sel-list .ord{font-family:var(--font-display);font-weight:800;font-size:22px;min-width:1.6ch}
+.sel-list .nm{flex:1;min-width:0;font-weight:700}
+.sel-list .acts{display:flex;gap:4px}
+.icon-btn{font:inherit;font-weight:700;width:44px;height:44px;background:transparent;color:var(--fg);border:2px solid var(--line);border-radius:50%;cursor:pointer;display:grid;place-items:center;padding:0}
+.icon-btn:disabled{opacity:.35;cursor:default}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.btn2{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--fg);cursor:pointer}
+.btn2.primary{background:var(--accent);color:var(--on-accent)}
+.btn2:disabled{opacity:.4;cursor:default}
+.sum{margin:0 0 12px;color:var(--muted);font-size:15px}
+.outline-label{display:block;font-size:14px;color:var(--muted);margin-bottom:6px}
+textarea#outline{width:100%;min-height:340px;padding:14px 16px;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--fg);background:var(--surface);border:2px solid var(--line);border-radius:12px;resize:vertical;white-space:pre;overflow:auto}
+.flash{min-height:1.5em;margin:8px 0 0;font-size:14px;font-weight:700}
+.how{margin:28px 0 0;padding:0 0 0 20px;color:var(--muted);font-size:15px;max-width:60ch}
+
+.design{margin-top:96px;background:var(--soft);padding:48px 0 56px}
+.design p.intro{max-width:62ch;margin:12px 0 0;color:var(--muted)}
+.principles{margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 48px}
+.principles div{padding:14px 0;border-top:2px solid var(--line)}
+.principles dt{font-family:var(--font-display);font-weight:800;font-size:19px}
+.principles dd{margin:2px 0 0;color:var(--muted);font-size:16px}
+footer{padding-block:32px 40px;font-size:14px;color:var(--muted)}
+
+@media (prefers-reduced-motion: no-preference){
+  html{scroll-behavior:smooth}
+  .btn{transition:transform .15s}
+  .hero .line>span{animation:rise .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
+  .fade{animation:fadeup .8s ease both;animation-delay:var(--d,0s)}
+  .hero-art{animation:float 7s ease-in-out 1.8s infinite}
+  .cake{transform-box:fill-box;transform-origin:center bottom;animation:drop 1s cubic-bezier(.3,1.5,.5,1) .35s both}
+  .glass{animation:slidein .8s cubic-bezier(.2,.8,.2,1) .9s both}
+  .juice{transform-box:fill-box;transform-origin:center bottom;animation:fill 1.2s ease 1.4s both}
+  .drip{transform-box:fill-box;transform-origin:center top;animation:drip .6s ease-out both;animation-delay:calc(1s + var(--k) * .12s)}
+  .slice{transform-box:fill-box;transform-origin:center;animation:wobble 5s ease-in-out 1.8s infinite}
+  .dot{animation:bob var(--t,6s) ease-in-out var(--dl,0s) infinite}
+  .marquee-track{animation:scroll 30s linear infinite}
+  .marquee:hover .marquee-track{animation-play-state:paused}
+  .js .reveal{transform:translateY(28px);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+  .js .reveal.in{transform:none}
+  .card{animation:cardin .5s ease both;animation-delay:calc(var(--i) * .06s);transition:transform .2s,outline-color .2s}
+  .card:hover{transform:translateY(-4px)}
+  .card .tile svg{transition:transform .25s}
+  .card:hover .tile svg{transform:rotate(-4deg) scale(1.08)}
+  .swap{animation:fadeup .5s ease both}
+  .ing .qty{animation:pop .35s ease}
+  .ing span{transition:opacity .15s}
+  .bar i{transition:width .5s cubic-bezier(.2,.8,.2,1)}
+  .ready{animation:pop .5s ease}
+  .steps .n{transition:background-color .2s,color .2s,transform .2s}
+  .steps li.done .n{transform:scale(1.08)}
+  .sel-list li{animation:fadeup .3s ease both}
+  @keyframes rise{from{transform:translateY(110%)}to{transform:none}}
+  @keyframes fadeup{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  @keyframes drop{from{transform:translateY(-60px) scale(.96);opacity:0}to{transform:none;opacity:1}}
+  @keyframes slidein{from{transform:translateX(50px);opacity:0}to{transform:none;opacity:1}}
+  @keyframes fill{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  @keyframes drip{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  @keyframes wobble{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @keyframes cardin{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  @keyframes pop{0%{transform:scale(.7)}60%{transform:scale(1.12)}100%{transform:scale(1)}}
+}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<symbol id="ic-bolo" viewBox="0 0 120 90">
+  <ellipse cx="60" cy="74" rx="46" ry="10" fill="#FFF6E5" stroke="#2A1608" stroke-width="3"/>
+  <path d="M26 44 V66 A34 9 0 0 0 94 66 V44 Z" fill="#E8A33D" stroke="#2A1608" stroke-width="3"/>
+  <ellipse cx="60" cy="44" rx="34" ry="9" fill="#FFF1CF" stroke="#2A1608" stroke-width="3"/><circle cx="60" cy="30" r="9" fill="#C0392B" stroke="#2A1608" stroke-width="3"/></symbol>
+<symbol id="ic-laranja" viewBox="0 0 120 90">
+  <ellipse cx="60" cy="74" rx="46" ry="10" fill="#FFF6E5" stroke="#2A1608" stroke-width="3"/>
+  <path d="M26 44 V66 A34 9 0 0 0 94 66 V44 Z" fill="#E8A33D" stroke="#2A1608" stroke-width="3"/>
+  <ellipse cx="60" cy="44" rx="34" ry="9" fill="#FFF1CF" stroke="#2A1608" stroke-width="3"/>
+    <circle cx="60" cy="30" r="11" fill="#F58A1F" stroke="#2A1608" stroke-width="3"/>
+    <path d="M71 26 Q82 16 90 24 Q80 34 71 26 Z" fill="#2F6B3A" stroke="#2A1608" stroke-width="3"/></symbol>
+<symbol id="ic-cenoura" viewBox="0 0 120 90">
+  <ellipse cx="60" cy="74" rx="46" ry="10" fill="#FFF6E5" stroke="#2A1608" stroke-width="3"/>
+  <path d="M26 44 V66 A34 9 0 0 0 94 66 V44 Z" fill="#E8A33D" stroke="#2A1608" stroke-width="3"/>
+  <ellipse cx="60" cy="44" rx="34" ry="9" fill="#6B3A1E" stroke="#2A1608" stroke-width="3"/>
+    <path d="M50 18 L70 18 L60 42 Z" fill="#F58A1F" stroke="#2A1608" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M60 18 Q55 6 50 9 M60 18 Q66 4 71 8" fill="none" stroke="#2F6B3A" stroke-width="3" stroke-linecap="round"/></symbol>
+<symbol id="ic-fuba" viewBox="0 0 120 90">
+  <ellipse cx="60" cy="74" rx="46" ry="10" fill="#FFF6E5" stroke="#2A1608" stroke-width="3"/>
+  <path d="M26 44 V66 A34 9 0 0 0 94 66 V44 Z" fill="#F2D45C" stroke="#2A1608" stroke-width="3"/>
+  <ellipse cx="60" cy="44" rx="34" ry="9" fill="#FFF1B0" stroke="#2A1608" stroke-width="3"/>
+    <circle cx="48" cy="44" r="2" fill="#2A1608"/><circle cx="62" cy="47" r="2" fill="#2A1608"/>
+    <circle cx="74" cy="43" r="2" fill="#2A1608"/><circle cx="56" cy="41" r="2" fill="#2A1608"/></symbol>
+<symbol id="ic-pudim" viewBox="0 0 120 90">
+    <ellipse cx="60" cy="72" rx="44" ry="10" fill="#FFF6E5" stroke="#2A1608" stroke-width="3"/>
+    <path d="M28 68 Q28 26 60 26 Q92 26 92 68 Q60 76 28 68 Z" fill="#D98E32" stroke="#2A1608" stroke-width="3"/>
+    <path d="M34 44 Q60 18 86 44 Q74 50 60 45 Q46 50 34 44 Z" fill="#8A4B14" stroke="#2A1608" stroke-width="3"/></symbol>
+<symbol id="ic-brigadeiro" viewBox="0 0 120 90">
+    <path d="M24 42 H96 Q96 78 60 78 Q24 78 24 42 Z" fill="#FFF6E5" stroke="#2A1608" stroke-width="3"/>
+    <ellipse cx="60" cy="42" rx="36" ry="9" fill="#6B3A1E" stroke="#2A1608" stroke-width="3"/>
+    <rect x="46" y="38" width="7" height="3" rx="1.5" fill="#FFF6E5"/>
+    <rect x="62" y="41" width="7" height="3" rx="1.5" fill="#F58A1F"/>
+    <rect x="76" y="38" width="7" height="3" rx="1.5" fill="#FFF6E5"/>
+    <line x1="86" y1="10" x2="66" y2="40" stroke="#2A1608" stroke-width="4" stroke-linecap="round"/></symbol>
+<symbol id="ic-pao" viewBox="0 0 120 90">
+    <ellipse cx="60" cy="72" rx="44" ry="10" fill="#FFF6E5" stroke="#2A1608" stroke-width="3"/>
+    <ellipse cx="60" cy="48" rx="34" ry="26" fill="#D98E32" stroke="#2A1608" stroke-width="3"/>
+    <circle cx="48" cy="42" r="3" fill="#2A1608"/><circle cx="66" cy="38" r="3" fill="#2A1608"/>
+    <circle cx="74" cy="52" r="3" fill="#2A1608"/><circle cx="52" cy="58" r="3" fill="#2A1608"/></symbol>
+<symbol id="ic-copo" viewBox="0 0 120 90">
+    <path d="M40 18 H80 L74 76 Q73 82 67 82 H53 Q47 82 46 76 Z" fill="#FFF6E5" stroke="#2A1608" stroke-width="3"/>
+    <path d="M42.6 34 H77.4 L74 76 Q73 79 67 79 H53 Q47 79 46 76 Z" fill="#F3E76B"/>
+    <circle cx="84" cy="22" r="11" fill="#F3E76B" stroke="#2A1608" stroke-width="3"/>
+    <line x1="84" y1="12" x2="84" y2="32" stroke="#FFF6E5" stroke-width="2"/>
+    <line x1="74" y1="22" x2="94" y2="22" stroke="#FFF6E5" stroke-width="2"/></symbol>
+<symbol id="ic-shake-morango" viewBox="0 0 120 90">
+  <path d="M42 24 H78 L72 76 Q71 82 65 82 H55 Q49 82 48 76 Z" fill="#FFF6E5" stroke="#2A1608" stroke-width="3"/>
+  <path d="M43.6 38 H76.4 L72 76 Q71 79 65 79 H55 Q49 79 48 76 Z" fill="#F4A6B5"/>
+  <line x1="68" y1="18" x2="82" y2="3" stroke="#2A1608" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="60" cy="24" rx="21" ry="8" fill="#FFF6E5" stroke="#2A1608" stroke-width="3"/><circle cx="60" cy="15" r="8" fill="#D6385A" stroke="#2A1608" stroke-width="3"/></symbol>
+<symbol id="ic-shake-chocolate" viewBox="0 0 120 90">
+  <path d="M42 24 H78 L72 76 Q71 82 65 82 H55 Q49 82 48 76 Z" fill="#FFF6E5" stroke="#2A1608" stroke-width="3"/>
+  <path d="M43.6 38 H76.4 L72 76 Q71 79 65 79 H55 Q49 79 48 76 Z" fill="#6B3A1E"/>
+  <line x1="68" y1="18" x2="82" y2="3" stroke="#2A1608" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="60" cy="24" rx="21" ry="8" fill="#FFF6E5" stroke="#2A1608" stroke-width="3"/><circle cx="60" cy="15" r="8" fill="#C0392B" stroke="#2A1608" stroke-width="3"/></symbol>
+</svg>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="#topo"><i aria-hidden="true"></i>Receitas da Casa</a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#receitas">Receitas</a>
+      <a href="#receita">Receita aberta</a>
+      <a href="#roteiro">Roteiro</a>
+      <a href="#design">Por trás do pôster</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="topo" aria-labelledby="h-hero">
+  <span class="dot" aria-hidden="true" style="left:4%;top:14%;width:26px;height:26px;--t:7s"></span>
+  <span class="dot" aria-hidden="true" style="left:46%;top:8%;width:14px;height:14px;--t:5s;--dl:-1s"></span>
+  <span class="dot" aria-hidden="true" style="left:58%;top:52%;width:34px;height:34px;--t:9s;--dl:-3s"></span>
+  <span class="dot" aria-hidden="true" style="left:92%;top:20%;width:20px;height:20px;--t:6s;--dl:-2s"></span>
+  <span class="dot" aria-hidden="true" style="left:30%;top:80%;width:18px;height:18px;--t:8s;--dl:-4s"></span>
+  <div class="wrap">
+    <div class="hero-text">
+      <span class="badge fade" style="--d:.05s">Receita do dia</span>
+      <h1 id="h-hero"><span class="line"><span style="--d:.15s">Bolo de</span></span><span class="line"><span style="--d:.3s">laranja</span></span></h1>
+      <div class="pill fade" style="--d:.55s">com suco</div>
+      <p class="lead fade" style="--d:.7s">Massa fofa, casquinha dourada e calda de suco por cima.</p>
+      <ul class="meta fade" style="--d:.85s">
+        <li>Preparo: 15 min</li>
+        <li>Forno: 40 min a 180 °C</li>
+        <li>Forma de 24 cm</li>
+      </ul>
+      <div class="cta fade" style="--d:1s">
+        <a class="btn solid" href="#receita" data-open="laranja">Ver receita</a>
+        <a class="btn" href="#receitas">Mais receitas</a>
+      </div>
     </div>
-  </header>
+    <div class="hero-art">
+      <svg role="img" aria-label="Ilustração de um bolo com cobertura e meia fatia de laranja no topo, ao lado de um copo de suco de laranja" viewBox="0 0 440 300" xmlns="http://www.w3.org/2000/svg">
+        <g class="cake">
+          <ellipse cx="180" cy="236" rx="150" ry="34" fill="#FFF6E5" stroke="#2A1608" stroke-width="3"></ellipse>
+          <path d="M60 150 V230 A120 30 0 0 0 300 230 V150 Z" fill="#E8A33D" stroke="#2A1608" stroke-width="3"></path>
+          <ellipse cx="180" cy="150" rx="120" ry="30" fill="#F4C46A" stroke="#2A1608" stroke-width="3"></ellipse>
+          <rect class="drip" style="--k:0" x="75" y="150" width="18" height="44" rx="9" fill="#FFF1CF" stroke="#2A1608" stroke-width="3"></rect>
+          <rect class="drip" style="--k:1" x="132" y="160" width="18" height="30" rx="9" fill="#FFF1CF" stroke="#2A1608" stroke-width="3"></rect>
+          <rect class="drip" style="--k:2" x="212" y="160" width="18" height="52" rx="9" fill="#FFF1CF" stroke="#2A1608" stroke-width="3"></rect>
+          <rect class="drip" style="--k:3" x="264" y="150" width="18" height="36" rx="9" fill="#FFF1CF" stroke="#2A1608" stroke-width="3"></rect>
+          <path d="M205 104 Q235 70 262 92 Q236 120 205 104 Z" fill="#2F6B3A" stroke="#2A1608" stroke-width="3"></path>
+          <path d="M155 104 Q125 70 98 92 Q124 120 155 104 Z" fill="#2F6B3A" stroke="#2A1608" stroke-width="3"></path>
+          <g class="slice">
+            <circle cx="180" cy="118" r="36" fill="#F58A1F" stroke="#2A1608" stroke-width="3"></circle>
+            <circle cx="180" cy="118" r="28" fill="#FFB454"></circle>
+            <line x1="152" y1="118" x2="208" y2="118" stroke="#FFF6E5" stroke-width="2"></line>
+            <line x1="180" y1="90" x2="180" y2="146" stroke="#FFF6E5" stroke-width="2"></line>
+            <line x1="160" y1="98" x2="200" y2="138" stroke="#FFF6E5" stroke-width="2"></line>
+            <line x1="200" y1="98" x2="160" y2="138" stroke="#FFF6E5" stroke-width="2"></line>
+          </g>
+          <ellipse cx="180" cy="150" rx="118" ry="28" fill="#FFF1CF" stroke="#2A1608" stroke-width="3"></ellipse>
+        </g>
+        <g class="glass">
+          <circle cx="378" cy="160" r="22" fill="#F58A1F" stroke="#2A1608" stroke-width="3"></circle>
+          <circle cx="378" cy="160" r="15" fill="#FFB454"></circle>
+          <path d="M340 160 L410 160 L402 250 Q401 262 389 262 L361 262 Q349 262 348 250 Z" fill="#FFF6E5" stroke="#2A1608" stroke-width="3"></path>
+          <path class="juice" d="M343.5 184 L406.5 184 L401 248 Q400 258 389 258 L361 258 Q350 258 349 248 Z" fill="#F58A1F"></path>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
 
-  <main class="main" role="main">
-    <!-- Hero / Receita do Dia -->
-    <section id="receita-do-dia" class="hero" aria-labelledby="hero-title">
-      <div class="container">
-        <div class="hero-content">
-          <span class="hero-badge">🍊 Receita do Dia</span>
-          <h1 id="hero-title" class="hero-title">Bolo de Laranja com Suco</h1>
-          <p class="hero-description">Fofo, úmido e com calda brilhante de laranja. A receita da casa que virou pôster.</p>
-          
-          <div class="hero-meta">
-            <div class="meta-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
-              <span>Preparo: 20 min</span>
-            </div>
-            <div class="meta-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 18a5 5 0 0 1-10 0M12 2v4M12 18v4M4.93 4.93l2.83 2.83"/></svg>
-              <span>Forno: 40 min</span>
-            </div>
-            <div class="meta-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/></svg>
-              <span>8 porções</span>
-            </div>
-            <div class="meta-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
-              <span>Fácil</span>
-            </div>
-          </div>
-          
-          <div class="hero-actions">
-            <button class="btn btn-primary" data-recipe="bolo-laranja" aria-label="Ver receita completa do Bolo de Laranja">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
-              Ver Receita Completa
-            </button>
-            <button class="btn btn-secondary" id="print-btn" aria-label="Imprimir receita">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5"/><path d="M18 18h2a2 2 0 0 0 2-2v-5"/><path d="M6 14h12v8H6z"/></svg>
-              Imprimir
-            </button>
-          </div>
-        </div>
-        
-        <div class="hero-visual">
-          <div class="bolo-animation" aria-hidden="true">
-            <div class="bolo-camada camada-base"></div>
-            <div class="bolo-camada camada-meio"></div>
-            <div class="bolo-camada camada-topo"></div>
-            <div class="cobertura"></div>
-            <div class="fatia-laranja"></div>
-            <div class="copo-suco"></div>
-            <div class="bolinhas" aria-hidden="true"></div>
-          </div>
-        </div>
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <div class="marquee-group">
+      <span>Receita da casa</span><i></i><span>9 receitas</span><i></i><span>Bolos</span><i></i><span>Sobremesas</span><i></i><span>Lanches</span><i></i><span>Bebidas</span><i></i>
+    </div>
+    <div class="marquee-group">
+      <span>Receita da casa</span><i></i><span>9 receitas</span><i></i><span>Bolos</span><i></i><span>Sobremesas</span><i></i><span>Lanches</span><i></i><span>Bebidas</span><i></i>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section id="receitas" aria-labelledby="h-rec">
+    <div class="sec-head">
+      <div>
+        <h2 id="h-rec">Receitas</h2>
+        <p class="sec-sub">Clique no nome para abrir a receita. Marque "Incluir no roteiro" para montar a sequência de slides.</p>
       </div>
-    </section>
-
-    <!-- Busca e Filtros -->
-    <section class="search-filters" aria-labelledby="filters-title">
-      <div class="container">
-        <h2 id="filters-title" class="visually-hidden">Buscar e filtrar receitas</h2>
-        <div class="search-box">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-          <input type="search" id="search-input" placeholder="Buscar receitas... (ex: bolo, chocolate, morango)" aria-label="Buscar receitas">
-        </div>
-        <div class="filter-chips" role="group" aria-label="Filtrar por categoria">
-          <button class="filter-chip active" data-category="all" aria-pressed="true">Todas</button>
-          <button class="filter-chip" data-category="Bolos" aria-pressed="false">Bolos</button>
-          <button class="filter-chip" data-category="Sobremesas" aria-pressed="false">Sobremesas</button>
-          <button class="filter-chip" data-category="Lanches" aria-pressed="false">Lanches</button>
-          <button class="filter-chip" data-category="Bebidas" aria-pressed="false">Bebidas</button>
-        </div>
+      <p class="count" id="count" aria-live="polite"></p>
+    </div>
+    <div class="finder">
+      <div class="field">
+        <label for="busca">Buscar receita</label>
+        <input id="busca" type="search" placeholder="Ex.: pudim" autocomplete="off">
       </div>
-    </section>
+      <div class="chips" id="chips" role="group" aria-label="Categorias"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
 
-    <!-- Grade de Receitas -->
-    <section id="grade" class="recipes-grid-section" aria-labelledby="grid-title">
-      <div class="container">
-        <header class="section-header">
-          <h2 id="grid-title" class="section-title">Todas as Receitas</h2>
-          <p class="section-subtitle">Selecione as receitas para incluir no seu PowerPoint personalizado</p>
-        </header>
-        <div class="selection-bar" id="selection-bar" hidden>
-          <span class="selection-count"><span id="selected-count">0</span> de <span id="total-recipes">8</span> selecionadas</span>
-          <button class="btn btn-primary" id="generate-pptx" disabled>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
-            Gerar PowerPoint + ZIP
-          </button>
-        </div>
-        <div class="recipes-grid" id="recipes-grid" role="list" aria-label="Lista de receitas">
-          <!-- Cards inseridos via JS -->
-        </div>
-      </div>
-    </section>
+  <section class="recipe" id="receita" aria-labelledby="h-receita">
+    <div id="recipe-view"></div>
+  </section>
 
-    <!-- Seção Sobre o Design -->
-    <section id="sobre" class="design-section" aria-labelledby="design-title">
-      <div class="container">
-        <header class="section-header">
-          <h2 id="design-title" class="section-title">Por Trás do Pôster</h2>
-          <p class="section-subtitle">Os 10 princípios de design e como cada um foi aplicado</p>
-        </header>
-        <div class="design-principles" id="design-principles">
-          <!-- Inserido via JS -->
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Modal da Receita -->
-  <dialog id="recipe-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-backdrop" tabindex="-1"></div>
-    <div class="modal-content">
-      <button class="modal-close" aria-label="Fechar receita">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
-      </button>
-      <div class="modal-body" id="modal-body">
-        <!-- Conteúdo inserido via JS -->
+  <section class="roteiro" id="roteiro" aria-labelledby="h-roteiro">
+    <div class="sec-head reveal">
+      <div>
+        <h2 id="h-roteiro">Roteiro para PowerPoint</h2>
+        <p class="sec-sub">Escolha as receitas nos cards, ajuste a ordem e copie o texto. Cada receita vira dois slides: ingredientes e modo de preparo.</p>
       </div>
     </div>
-  </dialog>
-
-  <!-- Toast notifications -->
-  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
-
-  <footer class="footer" role="contentinfo">
-    <div class="container">
-      <p>Feito com carinho — <span id="current-year"></span> Receitas da Casa</p>
-      <p class="footer-note">As receitas marcadas como "Em breve" são placeholders. O bolo de laranja, milkshakes e pudim têm receitas completas.</p>
+    <div class="tray">
+      <div>
+        <p class="sum" id="sum" aria-live="polite"></p>
+        <ol class="sel-list" id="sel-list"></ol>
+        <div class="tools">
+          <button class="btn2" type="button" id="sel-all">Selecionar todas</button>
+          <button class="btn2" type="button" id="sel-none">Limpar seleção</button>
+        </div>
+        <ol class="how">
+          <li>Copie o roteiro ao lado.</li>
+          <li>No PowerPoint, abra Exibir &gt; Estrutura de Tópicos.</li>
+          <li>Cole o texto. Cada linha sem recuo vira um slide.</li>
+        </ol>
+      </div>
+      <div>
+        <label class="outline-label" for="outline">Roteiro (texto)</label>
+        <textarea id="outline" readonly spellcheck="false"></textarea>
+        <div class="tools">
+          <button class="btn2 primary" type="button" id="copy">Copiar roteiro</button>
+        </div>
+        <p class="flash" id="flash" aria-live="polite"></p>
+      </div>
     </div>
-  </footer>
+  </section>
+</main>
 
-  <script src="app.js"></script>
-</body>
-</html>
+<section class="design" id="design" aria-labelledby="h-design">
+  <div class="wrap">
+    <h2 id="h-design" class="reveal">Por trás do pôster</h2>
+    <p class="intro">O pôster do bolo de laranja usa dez princípios de design gráfico. Não existe uma lista única: Figma lista 13, Dribbble 11, e esta é uma seleção de dez.</p>
+    <dl class="principles">
+      <div class="reveal"><dt>Hierarquia</dt><dd>O título grande domina e o texto corrido fica pequeno.</dd></div>
+      <div class="reveal"><dt>Contraste</dt><dd>Marrom-escuro sobre laranja e creme, fácil de ler.</dd></div>
+      <div class="reveal"><dt>Equilíbrio</dt><dd>Título à esquerda, ilustração à direita.</dd></div>
+      <div class="reveal"><dt>Alinhamento</dt><dd>Mesma margem e grade de três colunas.</dd></div>
+      <div class="reveal"><dt>Proximidade</dt><dd>Número, título e texto de cada passo ficam juntos.</dd></div>
+      <div class="reveal"><dt>Repetição</dt><dd>Seis cards de ingredientes com o mesmo molde.</dd></div>
+      <div class="reveal"><dt>Ritmo</dt><dd>Círculos laranja que crescem no rodapé.</dd></div>
+      <div class="reveal"><dt>Proporção</dt><dd>Escala marcada entre título e corpo do texto.</dd></div>
+      <div class="reveal"><dt>Espaço em branco</dt><dd>Respiro entre as seções.</dd></div>
+      <div class="reveal"><dt>Unidade</dt><dd>Uma paleta, duas fontes.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer class="wrap">Receitas da Casa. As quantidades vêm das fontes citadas em cada receita, exceto o bolo de laranja, que é receita da casa. Ao mudar o rendimento, confira ovos e tempo de forno.</footer>
+
+<script type="application/json" id="data">{
+  "site": "Receitas da Casa",
+  "recipes": [
+    {
+      "id": "laranja",
+      "title": "Bolo de laranja com suco",
+      "cat": "Bolos",
+      "icon": "laranja",
+      "tagline": "Massa fofa, casquinha dourada e calda de suco por cima.",
+      "yield": { "n": 8, "u": "porções" },
+      "prep": "15 min",
+      "cook": "40 min a 180 °C",
+      "ingredients": [
+        { "group": "Massa", "items": [
+          { "q": 3, "s": "ovo", "p": "ovos" },
+          { "q": 1, "s": "xícara de suco de laranja", "p": "xícaras de suco de laranja" },
+          { "q": 0.5, "s": "xícara de óleo", "p": "xícaras de óleo" },
+          { "q": 2, "s": "xícara de farinha de trigo", "p": "xícaras de farinha de trigo" },
+          { "q": 1.5, "s": "xícara de açúcar", "p": "xícaras de açúcar" },
+          { "q": 1, "s": "colher (sopa) de fermento", "p": "colheres (sopa) de fermento" }
+        ] },
+        { "group": "Calda", "items": [
+          { "q": 0.5, "s": "xícara de suco de laranja", "p": "xícaras de suco de laranja" },
+          { "q": 3, "s": "colher (sopa) de açúcar", "p": "colheres (sopa) de açúcar" }
+        ] }
+      ],
+      "steps": [
+        { "t": "Bata", "h": "Misture os ovos, o suco, o óleo e o açúcar. Junte a farinha aos poucos e, por último, o fermento, mexendo só até a massa ficar lisa." },
+        { "t": "Asse", "h": "Despeje em forma untada e leve ao forno pré-aquecido a 180 °C, até dourar. Um palito enfiado no centro deve sair limpo.", "tag": "cerca de 40 minutos" },
+        { "t": "Regue", "h": "Ferva o suco com o açúcar da calda até ficar levemente encorpado. Despeje sobre o bolo ainda morno.", "tag": "bolo morno absorve melhor" }
+      ],
+      "tips": [
+        { "t": "Suco coado", "h": "Coe o suco para tirar sementes e bagaço. A massa fica mais uniforme." },
+        { "t": "Raspas na massa", "h": "Raspar a casca de uma laranja (só a parte alaranjada) reforça o aroma. É opcional." },
+        { "t": "Não abra o forno", "h": "Espere uns 30 minutos antes de espiar. Abrir cedo pode fazer o bolo murchar." }
+      ],
+      "source": null,
+      "note": "Receita da casa, a mesma do pôster. As quantidades da calda são uma sugestão."
+    },
+    {
+      "id": "cenoura",
+      "title": "Bolo de cenoura",
+      "cat": "Bolos",
+      "icon": "cenoura",
+      "tagline": "Bolo de liquidificador com cobertura de chocolate cremosa.",
+      "yield": { "n": 15, "u": "fatias" },
+      "prep": "15 min",
+      "cook": "55 min a 200 °C",
+      "ingredients": [
+        { "group": "Massa", "items": [
+          { "q": 3, "s": "xícara de cenoura picada", "p": "xícaras de cenoura picada" },
+          { "q": 3, "s": "ovo médio", "p": "ovos médios" },
+          { "q": 1, "s": "xícara de óleo", "p": "xícaras de óleo" },
+          { "q": 1, "s": "xícara de leite", "p": "xícaras de leite" },
+          { "q": 2, "s": "xícara de açúcar", "p": "xícaras de açúcar" },
+          { "q": 1, "s": "pitada de sal", "p": "pitadas de sal" },
+          { "q": 3, "s": "xícara de farinha de trigo", "p": "xícaras de farinha de trigo" },
+          { "q": 1, "s": "colher (sopa) de fermento", "p": "colheres (sopa) de fermento" }
+        ] },
+        { "group": "Cobertura", "items": [
+          { "q": 1, "s": "lata de leite condensado", "p": "latas de leite condensado" },
+          { "q": 1, "s": "colher (sopa) de manteiga", "p": "colheres (sopa) de manteiga" },
+          { "q": 1, "s": "caixinha de creme de leite", "p": "caixinhas de creme de leite" },
+          { "q": 2, "s": "colher (sopa) de chocolate em pó", "p": "colheres (sopa) de chocolate em pó" }
+        ] }
+      ],
+      "steps": [
+        { "t": "Bata", "h": "No liquidificador, bata a cenoura, os ovos, o óleo e o leite por 1 minuto. Junte o açúcar e o sal e bata mais 1 minuto." },
+        { "t": "Misture", "h": "Em uma tigela, peneire a farinha com o fermento. Despeje o líquido do liquidificador aos poucos e incorpore com um batedor de arame." },
+        { "t": "Asse", "h": "Despeje em forma retangular (36 x 26 x 6 cm) untada e enfarinhada. Leve ao forno pré-aquecido a 200 °C.", "tag": "55 minutos" },
+        { "t": "Cobertura", "h": "Em uma panela, misture o leite condensado, a manteiga, o creme de leite e o chocolate em pó. Leve ao fogo médio e mexa por cerca de 2 minutos, até engrossar." },
+        { "t": "Cubra", "h": "Fure o bolo quente com um garfo, despeje a cobertura e espalhe. Sirva ainda morno." }
+      ],
+      "tips": [
+        { "t": "Cada forno é um forno", "h": "Se a superfície dourar rápido demais, baixe para 180 °C e cubra com papel-alumínio." },
+        { "t": "Fure o bolo quente", "h": "Os furos deixam a cobertura entrar na massa em vez de escorrer pelas bordas." }
+      ],
+      "source": { "name": "Receiteria", "url": "https://www.receiteria.com.br/receita/bolo-de-cenoura-com-cobertura-de-chocolate-simples/" }
+    },
+    {
+      "id": "fuba",
+      "title": "Bolo de fubá cremoso",
+      "cat": "Bolos",
+      "icon": "fuba",
+      "tagline": "Massa úmida de fubá com coco e queijo, que firma no forno.",
+      "yield": { "n": 20, "u": "pedaços" },
+      "prep": "20 min + 15 min de descanso",
+      "cook": "50 min a 190 °C",
+      "ingredients": [
+        { "group": "", "items": [
+          { "q": 3, "s": "ovo grande", "p": "ovos grandes" },
+          { "q": 1, "s": "xícara de açúcar refinado", "p": "xícaras de açúcar refinado" },
+          { "q": 3, "s": "colher (sopa) de manteiga sem sal", "p": "colheres (sopa) de manteiga sem sal" },
+          { "q": 600, "m": 1, "s": "ml de leite integral frio", "p": "ml de leite integral frio" },
+          { "q": 1, "s": "lata de leite condensado", "p": "latas de leite condensado" },
+          { "q": 1, "s": "xícara de fubá mimoso", "p": "xícaras de fubá mimoso" },
+          { "q": 0.333333, "s": "xícara de farinha de trigo", "p": "xícaras de farinha de trigo" },
+          { "q": 0.5, "s": "xícara de coco seco ralado fino", "p": "xícaras de coco seco ralado fino" },
+          { "q": 0.333333, "s": "xícara de parmesão ralado fino", "p": "xícaras de parmesão ralado fino" },
+          { "q": 1, "s": "xícara de queijo minas padrão ralado grosso", "p": "xícaras de queijo minas padrão ralado grosso" },
+          { "q": 1, "s": "colher (sopa) de fermento", "p": "colheres (sopa) de fermento" }
+        ] }
+      ],
+      "steps": [
+        { "t": "Prepare", "h": "Unte uma forma retangular de 22 x 32 cm com manteiga e enfarinhe. Pré-aqueça o forno a 190 °C." },
+        { "t": "Bata", "h": "No liquidificador, bata os ovos, metade do leite, a manteiga e o açúcar por cerca de 5 minutos." },
+        { "t": "Complete a massa", "h": "Junte o leite condensado, o fubá, a farinha e o resto do leite e bata 3 minutos. Acrescente o coco e os queijos e bata até ficar homogêneo. Misture o fermento com uma colher." },
+        { "t": "Descanse", "h": "Despeje na forma e deixe a massa parada antes de assar. Ela fica um pouco líquida, e é isso que dá a cremosidade.", "tag": "15 minutos" },
+        { "t": "Asse", "h": "Leve ao forno até firmar e dourar de leve. Espere esfriar por completo para desenformar.", "tag": "cerca de 50 minutos" }
+      ],
+      "tips": [
+        { "t": "Ponto do palito", "h": "Neste bolo o palito pode sair um pouco úmido. Confie na superfície firme e dourada." },
+        { "t": "Para servir", "h": "Combina com calda de goiabada ou açúcar polvilhado por cima." }
+      ],
+      "source": { "name": "Receiteria", "url": "https://www.receiteria.com.br/receita/bolo-cremoso-de-fuba/" }
+    },
+    {
+      "id": "pudim",
+      "title": "Pudim de leite",
+      "cat": "Sobremesas",
+      "icon": "pudim",
+      "tagline": "Pudim de leite condensado com calda de caramelo, assado em banho-maria.",
+      "yield": { "n": 8, "u": "porções" },
+      "prep": "30 min + 2 h de geladeira",
+      "cook": "45 min a 180 °C",
+      "ingredients": [
+        { "group": "Calda", "items": [
+          { "q": 1, "s": "xícara de açúcar", "p": "xícaras de açúcar" },
+          { "q": 0.5, "s": "xícara de água quente", "p": "xícaras de água quente" }
+        ] },
+        { "group": "Pudim", "items": [
+          { "q": 3, "s": "ovo médio", "p": "ovos médios" },
+          { "q": 320, "m": 1, "s": "ml de leite integral", "p": "ml de leite integral" },
+          { "q": 1, "s": "lata de leite condensado", "p": "latas de leite condensado" }
+        ] }
+      ],
+      "steps": [
+        { "t": "Caramelo", "h": "Em panela de fundo grosso, derreta o açúcar em fogo baixo, sem mexer muito. Junte a água quente com cuidado, porque pode espirrar, e mexa até virar uma calda." },
+        { "t": "Forma", "h": "Espalhe a calda no fundo e nas laterais de uma forma de pudim de 19 cm e reserve." },
+        { "t": "Bata", "h": "No liquidificador, bata os ovos, o leite e o leite condensado por 1 minuto. Passe a mistura por uma peneira direto na forma, para tirar bolhas." },
+        { "t": "Asse em banho-maria", "h": "Cubra a forma com papel-alumínio e coloque dentro de uma assadeira com água. Leve ao forno pré-aquecido a 180 °C.", "tag": "cerca de 45 minutos" },
+        { "t": "Gele e desenforme", "h": "Deixe amornar e leve à geladeira até firmar. Passe uma faca nas laterais e vire em um prato fundo.", "tag": "pelo menos 2 horas" }
+      ],
+      "tips": [
+        { "t": "Ponto certo", "h": "Espete um palito no centro: se sair limpo, está pronto. O tempo muda com o forno e a forma." },
+        { "t": "Baunilha", "h": "Uma essência de baunilha no liquidificador, junto com o leite, perfuma a massa." }
+      ],
+      "source": { "name": "Receiteria", "url": "https://www.receiteria.com.br/receita/pudim-de-leite-condensado/" }
+    },
+    {
+      "id": "brigadeiro",
+      "title": "Brigadeiro de colher",
+      "cat": "Sobremesas",
+      "icon": "brigadeiro",
+      "tagline": "Cremoso, de panela e de comer com colher.",
+      "yield": { "n": 8, "u": "porções" },
+      "prep": "25 min",
+      "cook": "fogo médio, até desgrudar do fundo",
+      "ingredients": [
+        { "group": "", "items": [
+          { "q": 1, "s": "lata de leite condensado", "p": "latas de leite condensado" },
+          { "q": 320, "m": 1, "s": "ml de leite", "p": "ml de leite" },
+          { "q": 2, "s": "colher (sopa) de cacau em pó", "p": "colheres (sopa) de cacau em pó" },
+          { "q": 1, "s": "colher (sopa) de manteiga", "p": "colheres (sopa) de manteiga" }
+        ] }
+      ],
+      "steps": [
+        { "t": "Dissolva", "h": "Em uma panela média, em fogo médio, misture o leite com o cacau até o cacau dissolver por completo." },
+        { "t": "Cozinhe", "h": "Junte o leite condensado e a manteiga. Mexa sem parar para não queimar, até a massa desgrudar do fundo e deslizar, deixando o fundo da panela solto." },
+        { "t": "Sirva", "h": "Desligue o fogo, passe para uma tigela e sirva na temperatura que preferir." }
+      ],
+      "tips": [
+        { "t": "Ponto de enrolar", "h": "Para modelar bolinhas, deixe cozinhar um pouco mais antes de desligar." },
+        { "t": "Fogo", "h": "Não deixe o fogo subir: o leite queima com facilidade no fundo da panela." }
+      ],
+      "source": { "name": "Receiteria", "url": "https://www.receiteria.com.br/receita/brigadeiro-de-colher/" }
+    },
+    {
+      "id": "paodequeijo",
+      "title": "Pão de queijo",
+      "cat": "Lanches",
+      "icon": "pao",
+      "tagline": "Pão de queijo mineiro com polvilho escaldado, para uma fornada grande.",
+      "yield": { "n": 50, "u": "unidades" },
+      "prep": "1 h",
+      "cook": "cerca de 50 min a 180 °C",
+      "ingredients": [
+        { "group": "", "items": [
+          { "q": 500, "m": 1, "s": "g de polvilho azedo", "p": "g de polvilho azedo" },
+          { "q": 500, "m": 1, "s": "g de polvilho doce", "p": "g de polvilho doce" },
+          { "q": 1, "s": "colher (sopa) de sal", "p": "colheres (sopa) de sal" },
+          { "q": 250, "m": 1, "s": "ml de leite", "p": "ml de leite" },
+          { "q": 250, "m": 1, "s": "ml de água", "p": "ml de água" },
+          { "q": 250, "m": 1, "s": "ml de óleo", "p": "ml de óleo" },
+          { "q": 6, "s": "ovo grande", "p": "ovos grandes" },
+          { "q": 400, "m": 1, "s": "g de queijo curado ralado grosso", "p": "g de queijo curado ralado grosso" },
+          { "q": 150, "m": 1, "s": "g de parmesão ralado (opcional)", "p": "g de parmesão ralado (opcional)" }
+        ] }
+      ],
+      "steps": [
+        { "t": "Polvilhos", "h": "Pré-aqueça o forno a 180 °C. Misture os dois polvilhos com o sal em uma tigela grande." },
+        { "t": "Escalde", "h": "Ferva o óleo, a água e o leite. Despeje sobre os polvilhos e mexa com uma colher até a massa esfriar." },
+        { "t": "Ovos e queijos", "h": "Com a massa fria e solta, junte os ovos e amasse com as mãos até ficar homogênea. Acrescente os queijos e misture." },
+        { "t": "Modele e asse", "h": "Com as mãos untadas de óleo, faça bolinhas e disponha na assadeira sem untar. Leve ao forno já quente.", "tag": "cerca de 50 minutos" }
+      ],
+      "tips": [
+        { "t": "Assadeira sem untar", "h": "Untar a assadeira faz os pães murcharem." },
+        { "t": "Não abra o forno", "h": "Espere ficarem prontos antes de abrir. O tempo varia com o tamanho das bolinhas: comece a vigiar por volta dos 30 minutos." }
+      ],
+      "source": { "name": "TudoGostoso", "url": "https://www.tudogostoso.com.br/receita/123709-pao-de-queijo-mineiro.html" },
+      "note": "A fonte diz apenas \"1 prato\" de queijo; os 400 g são uma estimativa. É uma receita grande: use a opção ½x para uma fornada menor."
+    },
+    {
+      "id": "limonada",
+      "title": "Limonada suíça",
+      "cat": "Bebidas",
+      "icon": "copo",
+      "tagline": "Limonada cremosa batida com leite condensado.",
+      "yield": { "n": 4, "u": "porções" },
+      "prep": "15 min",
+      "cook": "sem fogo",
+      "ingredients": [
+        { "group": "", "items": [
+          { "q": 4, "s": "limão", "p": "limões" },
+          { "q": 0.5, "s": "lata de leite condensado", "p": "latas de leite condensado" },
+          { "q": 1500, "m": 1, "s": "ml de água bem gelada", "p": "ml de água bem gelada" },
+          { "q": 2, "s": "colher (sopa) de açúcar", "p": "colheres (sopa) de açúcar" },
+          { "q": null, "s": "Gelo a gosto", "p": "Gelo a gosto" }
+        ] }
+      ],
+      "steps": [
+        { "t": "Prepare os limões", "h": "Lave os limões. Em 3 deles, tire a casca e a parte branca, corte em quatro e retire o miolo e as sementes." },
+        { "t": "Limão com casca", "h": "O quarto limão vai com a casca: corte em quatro e retire só o miolo e as sementes." },
+        { "t": "Bata", "h": "No liquidificador, bata os limões com o leite condensado, a água e o açúcar de 30 segundos a 1 minuto." },
+        { "t": "Coe e sirva", "h": "Coe em uma peneira e sirva em uma jarra com gelo." }
+      ],
+      "tips": [
+        { "t": "Amargor", "h": "A parte branca e as sementes amargam o suco. Bata pouco tempo e coe bem." },
+        { "t": "Casca fresca", "h": "Como um limão entra com casca, escolha frutas de casca verde e fina." }
+      ],
+      "source": { "name": "Receiteria", "url": "https://www.receiteria.com.br/receita/limonada-suica-simples/" }
+    },
+    {
+      "id": "shake-morango",
+      "title": "Milkshake de morango",
+      "cat": "Bebidas",
+      "icon": "shake-morango",
+      "tagline": "Sorvete e morangos frescos batidos até ficar cremoso.",
+      "yield": { "n": 600, "u": "ml" },
+      "prep": "15 min",
+      "cook": "sem fogo",
+      "ingredients": [
+        { "group": "Milkshake", "items": [
+          { "q": 6, "s": "bola de sorvete de morango", "p": "bolas de sorvete de morango" },
+          { "q": 8, "s": "morango", "p": "morangos" },
+          { "q": 3, "s": "colher (sopa) de leite em pó", "p": "colheres (sopa) de leite em pó" },
+          { "q": 100, "m": 1, "s": "ml de leite", "p": "ml de leite" }
+        ] },
+        { "group": "Para decorar", "items": [
+          { "q": null, "s": "Calda de morango, morangos inteiros e leite em pó", "p": "Calda de morango, morangos inteiros e leite em pó" }
+        ] }
+      ],
+      "steps": [
+        { "t": "Prepare os morangos", "h": "Lave bem, retire os talos e pique em pedaços pequenos." },
+        { "t": "Bata", "h": "No liquidificador, coloque os morangos, o leite em pó e o leite. Junte as bolas de sorvete e bata no modo pulsar até ficar cremoso." },
+        { "t": "Decore e sirva", "h": "Passe calda de morango pelas laterais da taça, despeje o milkshake, polvilhe leite em pó e encaixe um morango na borda. Sirva gelado." }
+      ],
+      "tips": [
+        { "t": "Modo pulsar", "h": "Pulsar evita que o sorvete derreta demais e o milkshake fique ralo." },
+        { "t": "Mais espesso", "h": "Para um milkshake mais grosso, use menos leite e sirva logo." }
+      ],
+      "source": { "name": "Receiteria", "url": "https://www.receiteria.com.br/receita/milk-shake-de-morango/" }
+    },
+    {
+      "id": "shake-chocolate",
+      "title": "Milkshake de chocolate",
+      "cat": "Bebidas",
+      "icon": "shake-chocolate",
+      "tagline": "Sorvete batido com leite gelado e calda de chocolate caseira.",
+      "yield": { "n": 480, "u": "ml" },
+      "prep": "15 min",
+      "cook": "calda: poucos minutos no fogo",
+      "ingredients": [
+        { "group": "Calda", "items": [
+          { "q": 6, "s": "colher (sopa) de chocolate em pó", "p": "colheres (sopa) de chocolate em pó" },
+          { "q": 120, "m": 1, "s": "ml de água", "p": "ml de água" },
+          { "q": 4, "s": "colher (sopa) de açúcar", "p": "colheres (sopa) de açúcar" }
+        ] },
+        { "group": "Milkshake", "items": [
+          { "q": 5, "s": "bola de sorvete de chocolate", "p": "bolas de sorvete de chocolate" },
+          { "q": 200, "m": 1, "s": "ml de leite gelado", "p": "ml de leite gelado" },
+          { "q": null, "s": "Chantilly e cerejas a gosto (opcional)", "p": "Chantilly e cerejas a gosto (opcional)" }
+        ] }
+      ],
+      "steps": [
+        { "t": "Calda", "h": "Em uma panela, misture o chocolate em pó, o açúcar e a água. Leve ao fogo médio e mexa sem parar. Quando ferver, continue até engrossar um pouco.", "tag": "faça antes" },
+        { "t": "Gele a calda", "h": "Desligue, passe para um recipiente e leve à geladeira enquanto bate o milkshake." },
+        { "t": "Bata", "h": "No liquidificador, bata as bolas de sorvete com o leite por 1 a 2 minutos, até ficar bem cremoso." },
+        { "t": "Monte", "h": "Passe a calda por dentro das taças, despeje o milkshake e finalize com chantilly e cereja, se quiser." }
+      ],
+      "tips": [
+        { "t": "Calda a gosto", "h": "A receita não define a quantidade de calda por taça. Comece com um fio e ajuste." },
+        { "t": "Calda gelada", "h": "Calda quente derrete o sorvete. Deixe esfriar antes de montar." }
+      ],
+      "source": { "name": "Receiteria", "url": "https://www.receiteria.com.br/receita/milk-shake-de-chocolate/" }
+    }
+  ]
+}
+</script>
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var DATA = JSON.parse(document.getElementById('data').textContent);
+  var R = DATA.recipes, byId = {};
+  R.forEach(function(r){ byId[r.id] = r; });
+  var tileColor = {Bolos:'#F58A1F', Sobremesas:'#F2C46D', Lanches:'#F4D9A0', Bebidas:'#FFB454'};
+  var cats = ['Todas','Bolos','Sobremesas','Lanches','Bebidas'];
+  var state = {
+    cur:'laranja', mult:1, cat:'Todas', q:'',
+    sel:['laranja','shake-morango','shake-chocolate'],
+    checked:{}, done:{}
+  };
+
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+  function norm(s){ return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+
+  /* ---------- números ---------- */
+  var FR = [[0,''],[0.25,'¼'],[1/3,'⅓'],[0.5,'½'],[2/3,'⅔'],[0.75,'¾'],[1,'']];
+  function fmtQ(v, metric){
+    if (metric){
+      var r = v >= 100 ? Math.round(v/10)*10 : v >= 20 ? Math.round(v/5)*5 : Math.round(v);
+      return String(r);
+    }
+    var whole = Math.floor(v + 1e-9), f = v - whole, best = 0, d = 9;
+    FR.forEach(function(p, i){ var dd = Math.abs(f - p[0]); if (dd < d){ d = dd; best = i; } });
+    if (best === FR.length - 1){ whole += 1; best = 0; }
+    var sym = FR[best][1];
+    if (whole === 0 && sym === '') sym = '¼';
+    return whole === 0 ? sym : whole + sym;
+  }
+  function ingText(it, m){
+    if (it.q == null) return {qty:'', name: it.s};
+    var v = it.q * m;
+    var q = fmtQ(v, it.m);
+    var plural = it.m ? true : Math.round(v * 4) / 4 >= 2;
+    return {qty:q, name: plural ? it.p : it.s};
+  }
+  function cookText(c){
+    if (/^(\d|cerca)/.test(c)) return 'Forno: ' + c;
+    return c.charAt(0).toUpperCase() + c.slice(1);
+  }
+  function fmtYield(y, m){
+    var n = Math.round(y.n * m);
+    return n + ' ' + y.u;
+  }
+
+  /* ---------- grade ---------- */
+  function renderChips(){
+    document.getElementById('chips').innerHTML = cats.map(function(c){
+      return '<button type="button" data-c="' + c + '" aria-pressed="' + (c === state.cat) + '">' + c + '</button>';
+    }).join('');
+  }
+  function renderCards(){
+    var q = norm(state.q.trim());
+    var list = R.filter(function(r){
+      return (state.cat === 'Todas' || r.cat === state.cat) && norm(r.title + ' ' + r.cat).indexOf(q) > -1;
+    });
+    document.getElementById('count').textContent = list.length + (list.length === 1 ? ' receita' : ' receitas');
+    var grid = document.getElementById('grid');
+    if (!list.length){
+      grid.innerHTML = '<p class="empty">Nenhuma receita encontrada. Tente outra palavra ou outra categoria.</p>';
+      return;
+    }
+    grid.innerHTML = list.map(function(r, i){
+      var sel = state.sel.indexOf(r.id) > -1;
+      return '<article class="card' + (sel ? ' sel' : '') + (r.id === state.cur ? ' cur' : '') + '" data-card="' + r.id + '" style="--i:' + i + '">' +
+        '<div class="tile" style="background:' + tileColor[r.cat] + '"><svg viewBox="0 0 120 90" aria-hidden="true"><use href="#ic-' + r.icon + '"></use></svg></div>' +
+        '<div class="card-body"><span class="cat">' + r.cat + '</span>' +
+        '<h3><button type="button" class="open" data-open="' + r.id + '">' + esc(r.title) + '</button></h3>' +
+        '<span class="status">Rende ' + fmtYield(r.yield, 1) + '</span></div>' +
+        '<label class="pick"><input type="checkbox" data-sel="' + r.id + '"' + (sel ? ' checked' : '') + '>Incluir no roteiro</label></article>';
+    }).join('');
+  }
+  function markCards(){
+    document.querySelectorAll('[data-card]').forEach(function(c){
+      var id = c.getAttribute('data-card');
+      c.classList.toggle('cur', id === state.cur);
+      c.classList.toggle('sel', state.sel.indexOf(id) > -1);
+      var cb = c.querySelector('input[data-sel]');
+      if (cb) cb.checked = state.sel.indexOf(id) > -1;
+    });
+  }
+
+  /* ---------- receita aberta ---------- */
+  var MULTS = [[0.5,'½x','Metade da receita'],[1,'1x','Receita original'],[2,'2x','Receita em dobro']];
+  function renderRecipe(animate){
+    var r = byId[state.cur], m = state.mult;
+    var groups = r.ingredients.map(function(g, gi){
+      var lis = g.items.map(function(it, ii){
+        var id = 'i-' + gi + '-' + ii, t = ingText(it, m);
+        return '<li><label for="' + id + '"><input type="checkbox" id="' + id + '"' + (state.checked[state.cur + id] ? ' checked' : '') + '>' +
+          (t.qty ? '<span class="qty">' + t.qty + '</span>' : '') + '<span>' + esc(t.name) + '</span></label></li>';
+      }).join('');
+      return (g.group ? '<h3 class="group-title">' + esc(g.group) + '</h3>' : '') + '<ul class="ing">' + lis + '</ul>';
+    }).join('');
+    var steps = r.steps.map(function(s, i){
+      var done = state.done[state.cur + i];
+      return '<li' + (done ? ' class="done"' : '') + '><div class="n" aria-hidden="true">' + (i + 1) + '</div><div><h3>' + esc(s.t) + '</h3><p>' + esc(s.h) + '</p>' +
+        '<div class="row">' + (s.tag ? '<span class="tag">' + esc(s.tag) + '</span>' : '') +
+        '<button class="done-btn" type="button" data-step="' + i + '" aria-pressed="' + (!!done) + '">' + (done ? 'Feito' : 'Marcar como feito') + '</button></div></div></li>';
+    }).join('');
+    var tips = r.tips.map(function(t){ return '<div class="tip"><h3>' + esc(t.t) + '</h3><p>' + esc(t.h) + '</p></div>'; }).join('');
+    var mult = MULTS.map(function(x){
+      return '<button type="button" data-m="' + x[0] + '" aria-label="' + x[2] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + '</button>';
+    }).join('');
+    var src = r.source ? 'Fonte: <a href="' + r.source.url + '" target="_blank" rel="noopener">' + esc(r.source.name) + '</a>. Texto reescrito.' : '';
+    var note = r.note ? esc(r.note) : '';
+    var fine = (note || src) ? '<p class="fine">' + [note, src].filter(Boolean).join(' ') + '</p>' : '';
+    var el = document.getElementById('recipe-view');
+    el.innerHTML = '<div class="swap">' +
+      '<div class="recipe-head"><div><span class="cat">' + r.cat + '</span><h2 id="h-receita" tabindex="-1">' + esc(r.title) + '</h2>' +
+      '<p>' + esc(r.tagline) + '</p>' +
+      '<ul class="facts"><li>Preparo: ' + esc(r.prep) + '</li><li>' + esc(cookText(r.cook)) + '</li></ul></div></div>' +
+      '<div class="cols"><div>' +
+      '<h3 class="group-title first">Ingredientes</h3>' +
+      '<p class="servings-label" id="servings-label">Rendimento</p>' +
+      '<div class="servings" id="servings" role="group" aria-labelledby="servings-label">' + mult + '</div>' +
+      '<p class="rend">Rende ' + fmtYield(r.yield, m) + '</p>' + groups + fine + '</div>' +
+      '<div><h3 class="group-title first">Modo de preparo</h3>' +
+      '<div class="progress"><div class="progress-text" id="prog-text" aria-live="polite"></div>' +
+      '<div class="bar" id="bar" role="progressbar" aria-label="Passos concluídos" aria-valuemin="0" aria-valuemax="' + r.steps.length + '" aria-valuenow="0"><i id="bar-fill"></i></div></div>' +
+      '<ol class="steps" id="steps">' + steps + '</ol><p class="ready" id="ready" hidden>Pronto. Bom apetite!</p></div></div>' +
+      '<div class="tips"><h2>Dicas</h2><div class="tips-grid">' + tips + '</div></div></div>';
+    updateProgress();
+  }
+  function updateProgress(){
+    var r = byId[state.cur], n = 0;
+    r.steps.forEach(function(s, i){ if (state.done[state.cur + i]) n++; });
+    document.getElementById('prog-text').textContent = n + ' de ' + r.steps.length + ' passos';
+    document.getElementById('bar').setAttribute('aria-valuenow', n);
+    document.getElementById('bar-fill').style.width = (n / r.steps.length * 100) + '%';
+    document.getElementById('ready').hidden = n !== r.steps.length;
+  }
+  function openRecipe(id){
+    if (!byId[id]) return;
+    state.cur = id; state.mult = 1;
+    renderRecipe(); markCards();
+    var sec = document.getElementById('receita');
+    sec.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block:'start'});
+    var h = document.getElementById('h-receita');
+    if (h) h.focus({preventScroll:true});
+  }
+
+  /* ---------- roteiro ---------- */
+  function ingLine(it){ var t = ingText(it, 1); return (t.qty ? t.qty + ' ' : '') + t.name; }
+  function buildOutline(){
+    if (!state.sel.length) return '';
+    var L = ['Receitas da Casa'];
+    state.sel.forEach(function(id){ L.push('\t' + byId[id].title); });
+    state.sel.forEach(function(id){
+      var r = byId[id];
+      L.push(r.title + ': ingredientes');
+      L.push('\tRende ' + fmtYield(r.yield, 1) + '. Preparo: ' + r.prep + '. ' + cookText(r.cook) + '.');
+      r.ingredients.forEach(function(g){
+        if (g.group) L.push('\t' + g.group);
+        g.items.forEach(function(it){ L.push((g.group ? '\t\t' : '\t') + ingLine(it)); });
+      });
+      L.push(r.title + ': modo de preparo');
+      r.steps.forEach(function(s, i){ L.push('\t' + (i + 1) + '. ' + s.t + ': ' + s.h); });
+    });
+    return L.join('\n');
+  }
+  function renderTray(){
+    var list = document.getElementById('sel-list');
+    list.innerHTML = state.sel.map(function(id, i){
+      var t = esc(byId[id].title);
+      return '<li><span class="ord">' + (i + 1) + '</span><span class="nm">' + t + '</span><span class="acts">' +
+        '<button type="button" class="icon-btn" data-act="up" data-i="' + i + '" aria-label="Mover ' + t + ' para cima"' + (i === 0 ? ' disabled' : '') + '>&uarr;</button>' +
+        '<button type="button" class="icon-btn" data-act="down" data-i="' + i + '" aria-label="Mover ' + t + ' para baixo"' + (i === state.sel.length - 1 ? ' disabled' : '') + '>&darr;</button>' +
+        '<button type="button" class="icon-btn" data-act="rm" data-i="' + i + '" aria-label="Tirar ' + t + ' do roteiro">&times;</button></span></li>';
+    }).join('');
+    var n = state.sel.length;
+    document.getElementById('sum').textContent = n
+      ? n + (n === 1 ? ' receita selecionada' : ' receitas selecionadas') + '. O deck terá ' + (1 + 2 * n) + ' slides: capa e dois por receita.'
+      : 'Nenhuma receita selecionada. Marque "Incluir no roteiro" nos cards.';
+    var ta = document.getElementById('outline');
+    ta.value = buildOutline();
+    document.getElementById('copy').disabled = !n;
+    document.getElementById('sel-none').disabled = !n;
+    document.getElementById('sel-all').disabled = n === R.length;
+  }
+  function flash(msg){
+    var f = document.getElementById('flash');
+    f.textContent = msg;
+    clearTimeout(flash.t);
+    flash.t = setTimeout(function(){ f.textContent = ''; }, 3500);
+  }
+
+  /* ---------- eventos ---------- */
+  document.addEventListener('click', function(e){
+    var o = e.target.closest('[data-open]');
+    if (o){ e.preventDefault(); openRecipe(o.getAttribute('data-open')); return; }
+
+    var c = e.target.closest('#chips button');
+    if (c){
+      state.cat = c.getAttribute('data-c'); renderChips(); renderCards();
+      var again = document.querySelector('#chips button[data-c="' + state.cat + '"]'); if (again) again.focus();
+      return;
+    }
+    var mb = e.target.closest('#servings button');
+    if (mb){
+      state.mult = parseFloat(mb.getAttribute('data-m')); renderRecipe();
+      var a2 = document.querySelector('#servings button[data-m="' + state.mult + '"]'); if (a2) a2.focus();
+      return;
+    }
+    var sb = e.target.closest('.done-btn');
+    if (sb){
+      var i = parseInt(sb.getAttribute('data-step'), 10), key = state.cur + i;
+      state.done[key] = !state.done[key];
+      var li = sb.closest('li'); li.classList.toggle('done', !!state.done[key]);
+      sb.setAttribute('aria-pressed', !!state.done[key]);
+      sb.textContent = state.done[key] ? 'Feito' : 'Marcar como feito';
+      updateProgress();
+      return;
+    }
+    var ab = e.target.closest('#sel-list button');
+    if (ab){
+      var idx = parseInt(ab.getAttribute('data-i'), 10), act = ab.getAttribute('data-act');
+      if (act === 'rm') state.sel.splice(idx, 1);
+      else { var j = act === 'up' ? idx - 1 : idx + 1; var tmp = state.sel[idx]; state.sel[idx] = state.sel[j]; state.sel[j] = tmp; }
+      renderTray(); markCards();
+      var keep = document.querySelector('#sel-list button[data-act="' + act + '"][data-i="' + (act === 'up' ? idx - 1 : act === 'down' ? idx + 1 : idx) + '"]');
+      if (keep && !keep.disabled) keep.focus();
+      return;
+    }
+    if (e.target.id === 'sel-all'){ state.sel = R.map(function(r){ return r.id; }); renderTray(); markCards(); return; }
+    if (e.target.id === 'sel-none'){ state.sel = []; renderTray(); markCards(); return; }
+    if (e.target.id === 'copy'){
+      var ta = document.getElementById('outline'), text = ta.value;
+      var fallback = function(){ ta.focus(); ta.select(); flash('Texto selecionado. Use Ctrl+C para copiar.'); };
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ flash('Roteiro copiado.'); }, fallback);
+      } else fallback();
+    }
+  });
+  document.addEventListener('change', function(e){
+    var t = e.target;
+    if (t.matches && t.matches('input[data-sel]')){
+      var id = t.getAttribute('data-sel'), at = state.sel.indexOf(id);
+      if (t.checked && at < 0) state.sel.push(id);
+      if (!t.checked && at > -1) state.sel.splice(at, 1);
+      renderTray(); markCards();
+    } else if (t.type === 'checkbox' && t.id && t.id.indexOf('i-') === 0){
+      state.checked[state.cur + t.id] = t.checked;
+    }
+  });
+  document.getElementById('busca').addEventListener('input', function(e){ state.q = e.target.value; renderCards(); });
+
+  /* ---------- revelar ao rolar ---------- */
+  var els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {threshold: 0.1});
+    els.forEach(function(el){ io.observe(el); });
+  } else els.forEach(function(el){ el.classList.add('in'); });
+
+  renderChips(); renderCards(); renderRecipe(); renderTray();
+})();
+</script>
+
+</body></html>
