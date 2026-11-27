@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Receitas da Casa - Site de receitas com design inspirado no pôster do Bolo de Laranja">
+  <title>Receitas da Casa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header fixo -->
+  <header class="header" role="banner">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Receitas da Casa - Início">
+        <svg class="logo-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" fill="#E85D04"/>
+          <path d="M24 14c-5.5 0-10 4.5-10 10s4.5 10 10 10 10-4.5 10-10-4.5-10-10-10zm0 16c-3.3 0-6-2.7-6-6s2.7-6 6-6 6 2.7 6 6-2.7 6-6 6z" fill="#F5E6D3"/>
+          <path d="M24 8c-8.8 0-16 7.2-16 16s7.2 16 16 16 16-7.2 16-16-7.2-16-16-16zm0 28c-6.6 0-12-5.4-12-12s5.4-12 12-12 12 5.4 12 12-5.4 12-12 12z" fill="#FFF" opacity="0.3"/>
+        </svg>
+        <span class="logo-text">Receitas da Casa</span>
+      </a>
+      
+      <nav class="nav" role="navigation" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#receita-do-dia" class="nav-link">Receita do Dia</a></li>
+          <li><a href="#grade" class="nav-link">Todas as Receitas</a></li>
+          <li><a href="#sobre" class="nav-link">Sobre o Design</a></li>
+        </ul>
+      </nav>
+      
+      <button class="theme-toggle" aria-label="Alternar tema" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="5"/>
+          <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="main" role="main">
+    <!-- Hero / Receita do Dia -->
+    <section id="receita-do-dia" class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-badge">🍊 Receita do Dia</span>
+          <h1 id="hero-title" class="hero-title">Bolo de Laranja com Suco</h1>
+          <p class="hero-description">Fofo, úmido e com calda brilhante de laranja. A receita da casa que virou pôster.</p>
+          
+          <div class="hero-meta">
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+              <span>Preparo: 20 min</span>
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 18a5 5 0 0 1-10 0M12 2v4M12 18v4M4.93 4.93l2.83 2.83"/></svg>
+              <span>Forno: 40 min</span>
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/></svg>
+              <span>8 porções</span>
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+              <span>Fácil</span>
+            </div>
+          </div>
+          
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-recipe="bolo-laranja" aria-label="Ver receita completa do Bolo de Laranja">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              Ver Receita Completa
+            </button>
+            <button class="btn btn-secondary" id="print-btn" aria-label="Imprimir receita">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5"/><path d="M18 18h2a2 2 0 0 0 2-2v-5"/><path d="M6 14h12v8H6z"/></svg>
+              Imprimir
+            </button>
+          </div>
+        </div>
+        
+        <div class="hero-visual">
+          <div class="bolo-animation" aria-hidden="true">
+            <div class="bolo-camada camada-base"></div>
+            <div class="bolo-camada camada-meio"></div>
+            <div class="bolo-camada camada-topo"></div>
+            <div class="cobertura"></div>
+            <div class="fatia-laranja"></div>
+            <div class="copo-suco"></div>
+            <div class="bolinhas" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Busca e Filtros -->
+    <section class="search-filters" aria-labelledby="filters-title">
+      <div class="container">
+        <h2 id="filters-title" class="visually-hidden">Buscar e filtrar receitas</h2>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          <input type="search" id="search-input" placeholder="Buscar receitas... (ex: bolo, chocolate, morango)" aria-label="Buscar receitas">
+        </div>
+        <div class="filter-chips" role="group" aria-label="Filtrar por categoria">
+          <button class="filter-chip active" data-category="all" aria-pressed="true">Todas</button>
+          <button class="filter-chip" data-category="Bolos" aria-pressed="false">Bolos</button>
+          <button class="filter-chip" data-category="Sobremesas" aria-pressed="false">Sobremesas</button>
+          <button class="filter-chip" data-category="Lanches" aria-pressed="false">Lanches</button>
+          <button class="filter-chip" data-category="Bebidas" aria-pressed="false">Bebidas</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grade de Receitas -->
+    <section id="grade" class="recipes-grid-section" aria-labelledby="grid-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="grid-title" class="section-title">Todas as Receitas</h2>
+          <p class="section-subtitle">Selecione as receitas para incluir no seu PowerPoint personalizado</p>
+        </header>
+        <div class="selection-bar" id="selection-bar" hidden>
+          <span class="selection-count"><span id="selected-count">0</span> de <span id="total-recipes">8</span> selecionadas</span>
+          <button class="btn btn-primary" id="generate-pptx" disabled>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
+            Gerar PowerPoint + ZIP
+          </button>
+        </div>
+        <div class="recipes-grid" id="recipes-grid" role="list" aria-label="Lista de receitas">
+          <!-- Cards inseridos via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Sobre o Design -->
+    <section id="sobre" class="design-section" aria-labelledby="design-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="design-title" class="section-title">Por Trás do Pôster</h2>
+          <p class="section-subtitle">Os 10 princípios de design e como cada um foi aplicado</p>
+        </header>
+        <div class="design-principles" id="design-principles">
+          <!-- Inserido via JS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal da Receita -->
+  <dialog id="recipe-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" tabindex="-1"></div>
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Fechar receita">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal-body" id="modal-body">
+        <!-- Conteúdo inserido via JS -->
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Toast notifications -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <p>Feito com carinho — <span id="current-year"></span> Receitas da Casa</p>
+      <p class="footer-note">As receitas marcadas como "Em breve" são placeholders. O bolo de laranja, milkshakes e pudim têm receitas completas.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,589 @@
+{
+  "bolo-laranja": {
+    "id": "bolo-laranja",
+    "title": "Bolo de Laranja com Suco",
+    "category": "Bolos",
+    "image": "🍊",
+    "description": "Fofo, úmido e com calda brilhante de laranja. A receita da casa.",
+    "servings_base": 8,
+    "pan": "Forma 24 cm (fundo falso ou untada)",
+    "prep_time": 20,
+    "cook_time": 40,
+    "difficulty": "Fácil",
+    "ingredients": [
+      {
+        "item": "Laranjas (suco + raspas)",
+        "amount": "3 unid.",
+        "unit": "médias"
+      },
+      {
+        "item": "Óleo vegetal",
+        "amount": "1/2",
+        "unit": "xícara"
+      },
+      {
+        "item": "Ovos",
+        "amount": "3",
+        "unit": "unid."
+      },
+      {
+        "item": "Açúcar",
+        "amount": "2",
+        "unit": "xícaras"
+      },
+      {
+        "item": "Farinha de trigo",
+        "amount": "2 1/2",
+        "unit": "xícaras"
+      },
+      {
+        "item": "Fermento em pó",
+        "amount": "1",
+        "unit": "colher (sopa)"
+      },
+      {
+        "item": "Sal",
+        "amount": "1",
+        "unit": "pitada"
+      }
+    ],
+    "syrup": [
+      {
+        "item": "Suco de laranja",
+        "amount": "1/2",
+        "unit": "xícara"
+      },
+      {
+        "item": "Açúcar",
+        "amount": "3",
+        "unit": "colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Preaqueça o forno a 180°C. Unte a forma com óleo e farinha.",
+      "No liquidificador, bata as laranjas (suco + raspas), óleo, ovos e açúcar até homogeneizar.",
+      "Transfira para tigela, adicione farinha, fermento e sal. Misture delicadamente com fouet.",
+      "Despeje na forma e asse por 35-40 min (teste do palito).",
+      "Para a calda: leve suco e açúcar ao fogo até dissolver. Fure o bolo quente e regue."
+    ],
+    "tips": [
+      "Use laranjas com casca fina (mais suco, menos amargor).",
+      "Não abra o forno nos primeiros 25 min para o bolo não murchar.",
+      "A calda quente no bolo quente garante absorção perfeita."
+    ],
+    "design_notes": [
+      "Cor laranja (#E85D04) = apetite + energia; marrom (#5D3A1A) = aconchego; creme (#F5E6D3) = leveza.",
+      "Fonte display: 'Baloo 2' (arredondada, acolhedora); corpo: 'DM Sans' (legível).",
+      "Ilustração do bolo em SVG: formas geométricas simples, estilo flat design.",
+      "Hierarquia visual: título > imagem > ingredientes > passos > dicas > design.",
+      "Espaçamento em escala 8px (8, 16, 24, 32, 48) — ritmo consistente.",
+      "Cards com elevação sutil (box-shadow) e hover lift (transform: translateY(-4px)).",
+      "Animações respeitam prefers-reduced-motion (acessibilidade).",
+      "Grid responsivo: 1 col (<600px), 2 col (600-900px), 3 col (900-1200px), 4 col (>1200px).",
+      "Estados de foco visíveis (outline 3px laranja) para navegação por teclado.",
+      "Design system documentado na seção 'Por trás do pôster'."
+    ]
+  },
+  "bolo-cenoura": {
+    "id": "bolo-cenoura",
+    "title": "Bolo de Cenoura com Cobertura de Chocolate",
+    "category": "Bolos",
+    "image": "🥕",
+    "description": "Clássico brasileiro: massa laranja vibrante, cobertura brilhante de chocolate.",
+    "servings_base": 8,
+    "pan": "Forma retangular 23x33 cm ou redonda 24 cm",
+    "prep_time": 15,
+    "cook_time": 40,
+    "difficulty": "Fácil",
+    "ingredients": [
+      {
+        "item": "Cenouras",
+        "amount": "3",
+        "unit": "médias (≈300g)"
+      },
+      {
+        "item": "Óleo vegetal",
+        "amount": "1/2",
+        "unit": "xícara"
+      },
+      {
+        "item": "Ovos",
+        "amount": "3",
+        "unit": "unid."
+      },
+      {
+        "item": "Açúcar",
+        "amount": "2",
+        "unit": "xícaras"
+      },
+      {
+        "item": "Farinha de trigo",
+        "amount": "2 1/2",
+        "unit": "xícaras"
+      },
+      {
+        "item": "Fermento em pó",
+        "amount": "1",
+        "unit": "colher (sopa)"
+      },
+      {
+        "item": "Sal",
+        "amount": "1",
+        "unit": "pitada"
+      }
+    ],
+    "syrup": [
+      {
+        "item": "Chocolate em pó",
+        "amount": "4",
+        "unit": "colheres (sopa)"
+      },
+      {
+        "item": "Açúcar",
+        "amount": "1",
+        "unit": "xícara"
+      },
+      {
+        "item": "Leite",
+        "amount": "1/2",
+        "unit": "xícara"
+      },
+      {
+        "item": "Manteiga",
+        "amount": "1",
+        "unit": "colher (sopa)"
+      }
+    ],
+    "steps": [
+      "Preaqueça forno a 180°C. Unte forma com manteiga e chocolate em pó.",
+      "Bata no liquidificador: cenouras picadas, óleo, ovos e açúcar até liso.",
+      "Misture farinha, fermento e sal à parte. Junte aos líquidos e misture.",
+      "Asse 35-40 min. Teste do palito deve sair limpo.",
+      "Cobertura: leve todos ingredientes ao fogo médio, mexendo até engrossar e brilhar.",
+      "Despeje sobre o bolo ainda quente."
+    ],
+    "tips": [
+      "Cenouras menores = mais doces e coloridas.",
+      "Peneire a farinha para massa mais leve.",
+      "Cobertura: não pare de mexer senão empelota."
+    ],
+    "design_notes": []
+  },
+  "bolo-fuba": {
+    "id": "bolo-fuba",
+    "title": "Bolo de Fubá Cremoso",
+    "category": "Bolos",
+    "image": "🌽",
+    "description": "Textura única: borda firme, centro cremoso. Cheiro de infância no forno.",
+    "servings_base": 8,
+    "pan": "Forma redonda 22 cm (fundo falso)",
+    "prep_time": 15,
+    "cook_time": 50,
+    "difficulty": "Fácil",
+    "ingredients": [
+      {
+        "item": "Leite",
+        "amount": "3",
+        "unit": "xícaras"
+      },
+      {
+        "item": "Óleo vegetal",
+        "amount": "1/2",
+        "unit": "xícara"
+      },
+      {
+        "item": "Ovos",
+        "amount": "3",
+        "unit": "unid."
+      },
+      {
+        "item": "Açúcar",
+        "amount": "2",
+        "unit": "xícaras"
+      },
+      {
+        "item": "Fubá mimoso",
+        "amount": "2",
+        "unit": "xícaras"
+      },
+      {
+        "item": "Farinha de trigo",
+        "amount": "1/2",
+        "unit": "xícara"
+      },
+      {
+        "item": "Fermento em pó",
+        "amount": "1",
+        "unit": "colher (sopa)"
+      },
+      {
+        "item": "Queijo parmesão ralado",
+        "amount": "1/2",
+        "unit": "xícara"
+      },
+      {
+        "item": "Sal",
+        "amount": "1",
+        "unit": "pitada"
+      }
+    ],
+    "syrup": [],
+    "steps": [
+      "Preaqueça forno a 180°C. Unte forma com manteiga e fubá.",
+      "Bata tudo no liquidificador (menos fermento) por 3 min — aerar bem.",
+      "Adicione fermento e pulse 2x só para incorporar.",
+      "Asse 45-50 min. Centro deve ficar levemente cremoso (balança de leve).",
+      "Desenforme morno. Polvilhe açúcar + canela se quiser."
+    ],
+    "tips": [
+      "Fubá mimoso (não o grosso) garante cremosidade.",
+      "Não abra forno antes de 40 min — o centro afunda.",
+      "Queijo parmesão realça o sabor sem ficar 'salgado'."
+    ],
+    "design_notes": []
+  },
+  "pudim": {
+    "id": "pudim",
+    "title": "Pudim de Leite Condensado",
+    "category": "Sobremesas",
+    "image": "🍮",
+    "description": "Liso, brilhante, com calda de caramelo âmbar. O rei dos almoços de domingo.",
+    "servings_base": 8,
+    "pan": "Forma de pudim 20 cm (furo central)",
+    "prep_time": 15,
+    "cook_time": 90,
+    "difficulty": "Médio",
+    "ingredients": [
+      {
+        "item": "Leite condensado",
+        "amount": "1",
+        "unit": "lata (395g)"
+      },
+      {
+        "item": "Leite (medida da lata)",
+        "amount": "2",
+        "unit": "latas"
+      },
+      {
+        "item": "Ovos",
+        "amount": "3",
+        "unit": "unid."
+      },
+      {
+        "item": "Essência de baunilha",
+        "amount": "1",
+        "unit": "colher (chá)"
+      }
+    ],
+    "syrup": [
+      {
+        "item": "Açúcar",
+        "amount": "1",
+        "unit": "xícara"
+      },
+      {
+        "item": "Água",
+        "amount": "1/4",
+        "unit": "xícara"
+      }
+    ],
+    "steps": [
+      "Caramelo: derreta açúcar com água em fogo baixo, sem mexer, até âmbar. Forre a forma.",
+      "Bata no liquidificador: leite condensado, leite, ovos, baunilha (30 seg).",
+      "Coe a mistura (remove bolhas = pudim liso). Despeje na forma caramelizada.",
+      "Asse em banho-maria: forma dentro de assadeira com água quente até metade.",
+      "Forno 180°C por 1h30. Teste: faca sai limpa.",
+      "Esfrie 2h na geladeira antes de desenformar."
+    ],
+    "tips": [
+      "Banho-maria com água QUENTE evita choque térmico (bolhas).",
+      "Coar é obrigatório para textura lisa.",
+      "Desenforme só gelado — passa faca na borda, vira num prato fundo."
+    ],
+    "design_notes": []
+  },
+  "brigadeiro": {
+    "id": "brigadeiro",
+    "title": "Brigadeiro Tradicional",
+    "category": "Sobremesas",
+    "image": "🍫",
+    "description": "Doce nacional: cremoso, brilhante, no ponto de enrolar. Festa não é festa sem ele.",
+    "servings_base": 30,
+    "pan": "Panela funda antiaderente + prato untado",
+    "prep_time": 5,
+    "cook_time": 15,
+    "difficulty": "Fácil",
+    "ingredients": [
+      {
+        "item": "Leite condensado",
+        "amount": "1",
+        "unit": "lata (395g)"
+      },
+      {
+        "item": "Chocolate em pó 50%",
+        "amount": "4",
+        "unit": "colheres (sopa)"
+      },
+      {
+        "item": "Manteiga sem sal",
+        "amount": "1",
+        "unit": "colher (sopa)"
+      },
+      {
+        "item": "Chocolate granulado",
+        "amount": "1",
+        "unit": "xícara (para enrolar)"
+      }
+    ],
+    "syrup": [],
+    "steps": [
+      "Misture leite condensado, chocolate e manteiga na panela fria.",
+      "Leve ao fogo médio-baixo, mexendo sempre com espátula de silicone.",
+      "Cozinhe até desgrudar do fundo (ponto de enrolar: ~10-15 min).",
+      "Transfira para prato untado com manteiga. Esfrie 30 min (ou geladeira 15 min).",
+      "Unte mãos com manteiga, faça bolinhas (≈20g) e passe no granulado."
+    ],
+    "tips": [
+      "Fogo baixo + mexer sempre = sem queimar no fundo.",
+      "Ponto certo: faz 'estrada' no fundo da panela ao raspar.",
+      "Manteiga nas mãos evita grudar e dá brilho."
+    ],
+    "design_notes": []
+  },
+  "pao-queijo": {
+    "id": "pao-queijo",
+    "title": "Pão de Queijo Mineiro",
+    "category": "Lanches",
+    "image": "🧀",
+    "description": "Por fora crocante, por dentro elástico e aerado. Queijo meia-cura é o segredo.",
+    "servings_base": 20,
+    "pan": "Assadeira + forminhas de empada (opcional)",
+    "prep_time": 15,
+    "cook_time": 25,
+    "difficulty": "Médio",
+    "ingredients": [
+      {
+        "item": "Polvilho doce",
+        "amount": "500",
+        "unit": "g"
+      },
+      {
+        "item": "Leite",
+        "amount": "250",
+        "unit": "ml"
+      },
+      {
+        "item": "Óleo vegetal",
+        "amount": "100",
+        "unit": "ml"
+      },
+      {
+        "item": "Ovos",
+        "amount": "2",
+        "unit": "unid."
+      },
+      {
+        "item": "Queijo meia-cura ralado",
+        "amount": "200",
+        "unit": "g"
+      },
+      {
+        "item": "Queijo parmesão ralado",
+        "amount": "50",
+        "unit": "g"
+      },
+      {
+        "item": "Sal",
+        "amount": "1",
+        "unit": "colher (chá)"
+      }
+    ],
+    "syrup": [],
+    "steps": [
+      "Ferva leite + óleo + sal. Despeje sobre o polvilho (escaldar) — misture rápido.",
+      "Espere amornar (não quente!). Adicione ovos, um a um, sovando.",
+      "Junte queijos e sove até massa lisa, elástica e levemente pegajosa.",
+      "Modele bolinhas (3-4 cm) — unte mãos com óleo.",
+      "Asse 200°C por 20-25 min até dourar e crescer."
+    ],
+    "tips": [
+      "Escaldar o polvilho = textura aerada (não pula!).",
+      "Massa morna + ovos = não coze os ovos.",
+      "Queijo meia-cura = sabor + elasticidade. Parmesão = crocância.",
+      "Congele crus: asse direto do freezer (+5 min)."
+    ],
+    "design_notes": []
+  },
+  "limonada": {
+    "id": "limonada",
+    "title": "Limonada Suíça (com casca)",
+    "category": "Bebidas",
+    "image": "🍋",
+    "description": "Batida com casca e tudo — aromática, cremosa, equilíbrio perfeito doce/ácido.",
+    "servings_base": 4,
+    "pan": "Liquidificador + jarra",
+    "prep_time": 5,
+    "cook_time": 0,
+    "difficulty": "Fácil",
+    "ingredients": [
+      {
+        "item": "Limões tahiti",
+        "amount": "2",
+        "unit": "grandes (casca fina)"
+      },
+      {
+        "item": "Água gelada",
+        "amount": "800",
+        "unit": "ml"
+      },
+      {
+        "item": "Açúcar",
+        "amount": "1/2",
+        "unit": "xícara (ajuste ao gosto)"
+      },
+      {
+        "item": "Gelo",
+        "amount": "a gosto",
+        "unit": ""
+      }
+    ],
+    "syrup": [],
+    "steps": [
+      "Lave bem os limões. Corte em 4, retire sementes visíveis e parte branca central.",
+      "Bata no liquidificador: limões (com casca), água, açúcar — 15 seg (não mais!).",
+      "Coe em peneira grossa (retém bagaço grosso, passa óleos da casca).",
+      "Sirva com gelo. Ajuste açúcar se needed."
+    ],
+    "tips": [
+      "Limão com casca fina = menos amargo. Tahiti é ideal.",
+      "Bater pouco = não libera amargor da parte branca.",
+      "Coar na peneira grossa mantém corpo e aroma."
+    ],
+    "design_notes": []
+  },
+  "milkshake-morango": {
+    "id": "milkshake-morango",
+    "title": "Milkshake de Morango",
+    "category": "Bebidas",
+    "image": "🍓",
+    "description": "Cremoso, rosa vibrante, com pedacinhos de fruta. Sorvete caseiro faz diferença.",
+    "servings_base": 2,
+    "pan": "Liquidificador + copos altos",
+    "prep_time": 5,
+    "cook_time": 0,
+    "difficulty": "Fácil",
+    "ingredients": [
+      {
+        "item": "Morango fresco",
+        "amount": "200",
+        "unit": "g (congele 1h antes)"
+      },
+      {
+        "item": "Sorvete de creme/baunilha",
+        "amount": "3",
+        "unit": "bolas generosas"
+      },
+      {
+        "item": "Leite integral gelado",
+        "amount": "200",
+        "unit": "ml"
+      },
+      {
+        "item": "Leite condensado",
+        "amount": "2",
+        "unit": "colheres (sopa)"
+      },
+      {
+        "item": "Chantilly + morango",
+        "amount": "para decorar",
+        "unit": ""
+      }
+    ],
+    "syrup": [],
+    "steps": [
+      "Congele morangos picados por 1h (textura mais cremosa, menos água).",
+      "Bata: morango congelado + sorvete + leite + leite condensado — 30 seg.",
+      "Não bata demais (aquece e vira sopa). Textura: espesso, cai devagar da colher.",
+      "Sirva em copos altos. Cubra com chantilly e morango inteiro."
+    ],
+    "tips": [
+      "Morango congelado > gelo (não aguada, engrossa).",
+      "Sorvete de boa qualidade = menos cristais de gelo.",
+      "Leite condensado = corpo + brilho + doçura na medida."
+    ],
+    "design_notes": []
+  },
+  "milkshake-chocolate": {
+    "id": "milkshake-chocolate",
+    "title": "Milkshake de Chocolate Belga",
+    "category": "Bebidas",
+    "image": "🍫",
+    "description": "Intenso, aveludado, com cacau 70% e calda quente. Sobremesa no copo.",
+    "servings_base": 2,
+    "pan": "Liquidificador + copos altos",
+    "prep_time": 5,
+    "cook_time": 2,
+    "difficulty": "Fácil",
+    "ingredients": [
+      {
+        "item": "Sorvete de chocolate bom",
+        "amount": "3",
+        "unit": "bolas generosas"
+      },
+      {
+        "item": "Leite integral gelado",
+        "amount": "200",
+        "unit": "ml"
+      },
+      {
+        "item": "Cacau em pó 70% (ou chocolate 50%)",
+        "amount": "2",
+        "unit": "colheres (sopa)"
+      },
+      {
+        "item": "Leite condensado",
+        "amount": "1",
+        "unit": "colher (sopa)"
+      },
+      {
+        "item": "Chocolate meio amargo",
+        "amount": "50",
+        "unit": "g (para calda)"
+      },
+      {
+        "item": "Creme de leite",
+        "amount": "50",
+        "unit": "ml (para calda)"
+      },
+      {
+        "item": "Chantilly + raspas",
+        "amount": "para decorar",
+        "unit": ""
+      }
+    ],
+    "syrup": [
+      {
+        "item": "Chocolate meio amargo",
+        "amount": "50",
+        "unit": "g"
+      },
+      {
+        "item": "Creme de leite",
+        "amount": "50",
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Calda: derreta chocolate + creme de leite no micro-ondas (30s + mexe). Reserve.",
+      "Bata: sorvete + leite + cacau + leite condensado — 20 seg (textura espessa).",
+      "Regue copo com calda (paredes + fundo). Despeje milkshake.",
+      "Cubra com chantilly, mais calda e raspas de chocolate."
+    ],
+    "tips": [
+      "Cacau 70% = sabor intenso, menos doce. Chocolate 50% = mais suave.",
+      "Calda quente + milkshake gelado = contraste perfeito.",
+      "Sorvete artesanal de chocolate = diferença absurda."
+    ],
+    "design_notes": []
+  }
+}
